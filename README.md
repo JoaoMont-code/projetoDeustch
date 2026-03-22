@@ -1,0 +1,1 @@
+Fala pessoal! Este aqui é um projeto que comecei para resolver um problema real que vejo na área da saúde: como fazer sistemas diferentes de países diferentes conversarem (interoperabilidade). O nome é em alemão porque o foco inicial é essa ponte de dados médicos internacionais.
